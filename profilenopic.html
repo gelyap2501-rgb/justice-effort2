@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main page</title>
+
+    <link rel="stylesheet" href="profilenopic.css">
+</head>
+<body class="page">
+   <main class="page_content">
+            <header class="header">
+                <img class="logo_header" 
+                src="srs/asserts/icons/Logoblack.svg"
+                alt="logo">
+                <nav class="nav">
+                    <a href="mainpagereg.html" class="nav_link nav_other">All articles</a>
+                    <a href="myarticles.html" class="nav_link nav_other">My articles</a>
+                    <a href="#" class="nav_link nav_other">Add article</a>
+                    <a href="profile.html" class="nav_link nav_opened">Profile</a>
+                </nav>
+                <div class="header_btn"> 
+                <button class="signin_btn signin_btn_header">Logout</button>
+                </div>
+            </header>
+            <hr class="header_line"> 
+              <div class="page_info">
+                <h1 class="title_h1">Profile</h1>
+                <div class="info_wrapper">
+                <div class="me_wrapper">
+                    <div class="border">
+                    <div class="me">
+                       <div class="my_avatar"> <img src="srs/asserts/icons/User.svg" class="icon" alt="my_img"></div> 
+                        <a href="profile.html"><button class="change_btn">Upload photo</button></a>
+                    </div>
+                    </div>    
+                </div>
+                <div class="form_wrapper">
+                    <div class="name_form">
+                        <div class="name"><label class="label" for="first_name">First name</label>
+                        <input class="input input_name" value="Janay" type="text" id="first_name"></div>
+                        <div class="name"><label class="label" for="last_name">Last name</label>
+                        <input class="input input_name" value="Wright" type="text" id="last_name"></div>
+                    </div>
+                        <label class="label" for="description">Description</label>
+                        <textarea class="input input_descr" type="text" id="description">Janay Pellentesque odio nisi, euismod in, pharetra a, ultricies in, diam. Sed arcu.</textarea> 
+                    <button class="save_btn">Save Changes</button>    
+                </div>
+              </div> 
+            </div>  
+            <footer class="footer_wrapper">
+                <div class="footer_info">
+                    <div class="footer_login">
+                        <img class="logo_footer" 
+                        src="srs/asserts/icons/Logo.svg"
+                        alt="logo">
+                        <nav class="nav">
+                            <a href="mainpagereg.html" class="nav_link nav_other">All articles</a>
+                            <a href="myarticles.html" class="nav_link nav_other">My articles</a>
+                            <a href="#" class="nav_link nav_other">Add article</a>
+                            <a href="profile.html" class="nav_link nav_other">Profile</a>
+                        </nav>
+                        <div class="footer_btn">
+                        <button class="signin_btn signin_btn_footer">Sign in</button>
+                        </div>
+                    </div>
+                <hr class="line_footer"> 
+                    <div class="footer_rights">
+                        <p class="footer_rights_left" style="color: #808080;">© 2021 Justice-it. All rights reserved.</p>
+                        <p class="footer_rights_right" style="color: #808080;">© 2021 Justice-team. All rights reserved.</p>
+                    </div>
+                </div>
+        </footer>
+    </main>         
+</body>
+</html>

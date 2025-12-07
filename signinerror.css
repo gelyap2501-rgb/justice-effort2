@@ -1,0 +1,234 @@
+font-face {
+font-family:'Inter';
+font-weight: 400;
+src: url(srs/asserts/font/Inter/static/Inter_24pt-Regular.ttf);
+}
+
+@font-face {
+  font-family:'Playfair Display';
+  font-weight: 700;
+  src: url(srs/asserts/font/Playfair_Display/static/PlayfairDisplay-Bold.ttf);
+}
+
+@font-face { 
+  font-family: 'IBM Plex Sans';
+  font-weight: 400;
+  src: url(srs/asserts/font/IBM_Plex_Sans/static/IBMPlexSans-Regular.ttf);
+
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans Medium';
+  font-weight: 500;
+  src: url(srs/asserts/font/IBM_Plex_Sans/static/IBMPlexSans-Medium.ttf);
+}
+
+html {
+    font-size: 16px;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, p, hr, body {
+    margin: 0;
+    padding: 0;
+}
+
+button, a {
+    cursor: pointer;
+}
+
+/* Шрифты */
+
+.page {
+  font-family: 'IBM Plex Sans';
+  font-weight: 400;
+}
+ 
+.title_h1 {
+  font-family: "Playfair Display";
+  font-weight: 700;
+  color: #242424;
+}
+
+.footer_rights {
+ font-family:'Inter';
+ font-weight:  400;
+}
+
+.login_acc_btn {
+    font-family: 'IBM Plex Sans';
+    font-size: 16px;
+}
+
+/* Конец шрифтов */
+
+.page {
+  display: flex;
+  flex-direction: column;
+
+} 
+
+.header {
+ display: flex;
+ justify-content: space-between;
+ margin-left: 418px;
+ margin-right: 418px;
+ margin-top: 24px;
+}
+
+.logo_header {
+  display: block;
+  width: 268px;
+}
+
+.header_btn {
+  display: flex; 
+  flex-direction: row;
+  text-decoration: none;
+  column-gap: 24px;
+}
+
+.login_btn {
+  height: 47px;
+  width: 113px;
+  font-size: 16px;
+  margin-right: 24px;
+  text-decoration: none;
+  
+}
+
+.signin_btn {
+  height: 47px;
+  width: 113px;
+  font-size: 16px;
+  text-decoration: none;
+
+}
+
+.login_btn_header {
+ background-color: transparent;
+ border-width: 1px;
+ border-color: #242424;
+}
+
+.signin_btn_header {
+  background-color: #242424;
+  color: #ffffff;
+  text-decoration: none
+}
+
+.header_line {
+  border: none;
+  border-top: 1px solid #EBEBEB;
+  width: 100%;
+  margin-top: 24px;
+
+}
+
+.login_acc_btn {
+  background-color: #242424;
+  color: #ffffff;
+  border: none;
+  text-decoration: none;
+  width: 396px;
+  height: 55px;
+  margin-top: 6px;
+  margin-bottom: 110px;
+  font-size: 16px;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    column-gap: 32px;
+    margin-left: 418px;
+    margin-right: 418px;   
+}
+
+.title_h1 {
+    margin-bottom: 16px;
+    margin-top: 80px;
+    font-size: 36px;
+}
+
+.input_box {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 12px;
+    font-size: 14px;
+}
+
+.input {
+    padding: 0;
+    border-width: 1px;
+    border-color: #CF4949;
+    width: 394px;
+    height: 47px;
+}
+
+.error {
+    font-size: 11px;
+    color: #CF4949;
+    margin-bottom: 24px;
+}
+
+.footer_wrapper {
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+  max-height: 100vh;
+  background: #242424;
+  height: 240px;
+  align-content: space-between;
+}
+
+.footer_info {
+  margin-left: 425px;
+  margin-right: 425px;
+  padding-top: 72px;
+}
+
+.footer_login {
+  display: flex;
+  justify-content: space-between;
+}
+
+.login_btn_footer {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+}
+.signin_btn_footer {
+  border-color: #ffffff;
+  background: transparent;
+  color: #ffffff;
+  border-width: 1px;
+}
+
+.line_footer {
+  border: none;
+  border-top: 1px solid #ffffff;
+  opacity: 0.5;
+  margin-top: 64px;
+  width: 1070px;
+  align-items: center;
+}
+
+.footer_rights {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  font-size: 12px;
+  }

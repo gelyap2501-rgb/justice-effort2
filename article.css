@@ -1,0 +1,356 @@
+@font-face {
+font-family:'Inter';
+font-weight: 400;
+src: url(srs/asserts/font/Inter/static/Inter_24pt-Regular.ttf);
+}
+
+@font-face {
+  font-family:'Playfair Display';
+  font-weight: 700;
+  src: url(srs/asserts/font/Playfair_Display/static/PlayfairDisplay-Bold.ttf);
+}
+
+@font-face { 
+  font-family: 'IBM Plex Sans';
+  font-weight: 400;
+  src: url(srs/asserts/font/IBM_Plex_Sans/static/IBMPlexSans-Regular.ttf);
+
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans Medium';
+  font-weight: 500;
+  src: url(srs/asserts/font/IBM_Plex_Sans/static/IBMPlexSans-Medium.ttf);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    color: #8c8c8c;
+    justify-content: center;
+}
+
+h1, h2, h3, h4, h5, p, hr, body {
+    margin: 0;
+    padding: 0;
+}
+
+button, a {
+    cursor: pointer;
+}
+
+/* Шрифты */
+
+.page {
+  font-family: 'IBM Plex Sans';
+  font-weight: 400;
+}
+ 
+.title_2 {
+  font-family: "Playfair Display";
+  font-weight: 400;
+  color: #242424;
+}
+
+.title_h1 {
+  font-family: "Playfair Display";
+  font-weight: 700;
+  color: #242424;
+  font-size: 48px;
+  line-height: 60px;
+}
+
+.hashtag {
+ font-family:'Inter';
+ font-weight:  400;
+}
+
+.author {
+ font-family: 'IBM Plex Sans Medium';
+ font-weight: 500; 
+}
+
+.footer_rights {
+  font-family:'Inter';
+ font-weight:  400;
+}
+
+
+/* Конец шрифтов */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.page_info {
+  display: flex;
+  margin-top: 80px;
+  margin-left: 418px;
+  margin-right: 418px;
+}
+
+.header {
+ display: flex;
+ justify-content: space-between;
+ margin-left: 418px;
+ margin-right: 418px;
+ margin-top: 24px;
+}
+
+.logo_header {
+  display: block;
+  width: 268px;
+  margin-right: 242px;
+}
+ 
+.nav {
+  display: flex;
+  align-items: center;
+  column-gap: 40px;
+  font-size: 15px;
+}
+
+.nav_opened {
+    text-underline-offset: 8px;
+    color: #242424;
+}
+
+.nav_other {
+    text-decoration: none;
+    color: #8c8c8c;
+
+}
+
+.header_btn {
+  display: flex; 
+  flex-direction: row;
+  text-decoration: none;
+}
+
+.logout_btn {
+  height: 47px;
+  width: 113px;
+  font-size: 16px;
+  text-decoration: none;
+
+}
+
+.logout_btn_header {
+  background-color: #242424;
+  border: none;
+  color: #ffffff;
+  text-decoration: none
+}
+
+.header_line {
+  position: absolute;
+  border: none;
+  border-top: 1px solid #EBEBEB;
+  width: 100%;
+  margin-top: 24px;
+
+}
+
+.descr {
+  font-size: 14px;
+}
+
+.img_descr {
+  margin-top: 24px;
+  margin-bottom: 48px;
+  font-size: 14px;
+}
+
+.line_article {
+  position: absolute;
+  border: none;
+  border-top: 1px solid #EBEBEB;
+  width: 664px;
+  bottom: 0;
+  right: 0;
+}
+
+.all_articles_btn {
+  margin-right: auto;
+  border: 1px solid #8c8c8c;
+  background: transparent;
+  width: 124px;
+  height: 47px;
+  color: #8c8c8c;
+}
+
+
+.popular_articles {
+  display: flex;
+  flex-direction: column;
+  margin-left: 73px;
+  width: 664x;
+}
+
+.article_wrapper {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin-bottom: 40px;
+  width: 664px;
+}
+
+.title_h1 {
+    margin-top: 16px;
+    margin-bottom: 32px;
+}
+
+.title_2 {
+    margin-top: 40px;
+    margin-bottom: 32px;
+}
+
+.article {
+  display: flex;
+}
+
+.article_text {
+    margin-bottom: 26px;
+}
+
+.article_preview {
+  display: flex;
+  flex-direction: column;
+}
+
+.article_info {
+  display: flex;
+  bottom: 25px;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.hashtag {
+  text-align: center;
+  font-size: 12px;
+  background: #F6F6F6;
+  border-radius: 118px;
+  width: 100px;
+  height: 26px;
+  line-height: 26px;
+}
+
+.article {
+  display: flex;
+  font-size: 16px;
+}
+
+.article_img {
+  display: flex;
+  width: 676px;
+  height: 399px;
+  margin-bottom: 32px;
+}
+
+.article_info {
+  display: flex;
+  height: 40px;
+  line-height: 40px;
+  margin-top: 22px;
+  margin-bottom: 23px;
+}
+
+.author {
+  font-size: 14px;
+}
+
+.author_avatar_img {
+  border-radius: 50%;
+  margin-right: 13px;
+}
+
+.date {
+  font-size: 12px;
+  margin-right: 24px;
+  margin-left: 24px;
+}
+
+.viewers {
+  display: flex;
+  font-size: 12px;
+  column-gap: 8px;
+  
+}
+
+.eye_icon {
+  width: 20px;
+  bottom: 0;
+}
+
+.popular_articles {
+  display: flex;
+  width: 100%;
+}
+
+.typography_btn {
+  margin-left: auto;
+  border: 1px solid #8c8c8c;
+  background: transparent;
+  width: 116px;
+  height: 36px;
+}
+
+.footer_wrapper {
+  display: flex;
+  flex-direction: column;
+  background: #242424;
+  height: 240px;
+  align-content: space-between;
+}
+
+.footer_info {
+margin-left: 425px;
+margin-right: 425px;
+padding-top: 72px;
+}
+
+.logo_footer {
+  margin-right: 242px;
+}
+
+.footer_login {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logout_btn_footer {
+  border-color: #ffffff;
+  background: transparent;
+  color: #ffffff;
+  border-width: 1px;
+}
+
+.line_footer {
+  border: none;
+  border-top: 1px solid #ffffff;
+  opacity: 0.5;
+  margin-top: 64px;
+  width: 1070px;
+  align-items: center;
+}
+
+.footer_rights {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  font-size: 12px;
+  }
